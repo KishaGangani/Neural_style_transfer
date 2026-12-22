@@ -4,7 +4,9 @@ A PyTorch Adaptive Instance Normalization (AdaIN) Neural Style Transfer web appl
 
 ## Live App
 
-> Deployment link will be added here once Streamlit Community Cloud deployment is live.
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://kishagangani-neural-style-transfer-streamlit-app-txsk9g.streamlit.app/)
+
+🚀 **Live Demo:** https://kishagangani-neural-style-transfer-streamlit-app-txsk9g.streamlit.app/
 
 ## Features
 

@@ -254,7 +254,7 @@ iframe[title="streamlit_components_v1.html"],
     background: linear-gradient(to right, #818cf8, #c084fc);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
-    text-decoration: none;
+    text-decoration: none !important;
     display: inline-flex;
     align-items: center;
 }
@@ -333,16 +333,16 @@ iframe[title="streamlit_components_v1.html"],
     border-right: 2px solid rgba(255, 255, 255, 0.75);
     white-space: nowrap;
     overflow: hidden;
-    width: 0;
+    width: fit-content;
+    max-width: 0;
     animation: typing 3.5s steps(40, end) forwards, blink-caret .75s step-end infinite;
     margin: 0 auto;
     display: inline-block;
-    text-align: left;
-    max-width: 100%;
+    text-align: center;
 }
 @keyframes typing {
-    from { width: 0 }
-    to { width: 100% }
+    from { max-width: 0 }
+    to { max-width: 100% }
 }
 @keyframes blink-caret {
     from, to { border-color: transparent }
@@ -513,9 +513,11 @@ iframe[title="streamlit_components_v1.html"],
 }
 
 /* Primary Transfer Style Button */
+[data-testid="stButton"],
 .stButton {
     display: flex !important;
     justify-content: center !important;
+    width: 100% !important;
     margin-top: 2rem !important;
 }
 .stButton > button {
@@ -533,6 +535,7 @@ iframe[title="streamlit_components_v1.html"],
     animation: glowing 2s infinite !important;
     width: auto !important;
     min-height: 60px !important;
+    margin: 0 auto !important;
 }
 .stButton > button p {
     font-family: 'Orbitron', sans-serif !important;
