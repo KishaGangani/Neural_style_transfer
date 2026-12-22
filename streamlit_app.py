@@ -155,6 +155,7 @@ html, body, .stApp {
 [data-testid="stAppViewContainer"],
 [data-testid="stMain"] {
     background: transparent !important;
+    overflow-x: hidden !important;
 }
 
 .block-container {
@@ -727,15 +728,15 @@ iframe[title="streamlit_components_v1.html"],
     color: #94a3b8;
 }
 
-/* Footer Section (full-bleed) */
+/* Footer Section */
 .footer-section {
     background: rgba(15, 23, 42, 0.95);
     border-top: 1px solid rgba(255, 255, 255, 0.05);
     padding: 4rem 0 2rem;
     margin-top: 5rem;
-    margin-left: calc(50% - 50vw);
-    margin-right: calc(50% - 50vw);
-    width: 100vw;
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 20px 20px 0 0;
     color: #94a3b8;
     position: relative;
     z-index: 2;
