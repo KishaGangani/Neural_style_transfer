@@ -513,6 +513,14 @@ iframe[title="streamlit_components_v1.html"],
 }
 
 /* Primary Transfer Style Button */
+.st-key-transfer_style_btn,
+[data-testid="stElementContainer"]:has(.stButton) {
+    width: 100% !important;
+    display: flex !important;
+    justify-content: center !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
 [data-testid="stButton"],
 .stButton {
     display: flex !important;
@@ -589,9 +597,18 @@ iframe[title="streamlit_components_v1.html"],
 }
 
 /* Download Button */
+.st-key-download_result_btn,
+[data-testid="stElementContainer"]:has(.stDownloadButton) {
+    width: 100% !important;
+    display: flex !important;
+    justify-content: center !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
 .stDownloadButton {
     display: flex !important;
     justify-content: center !important;
+    width: 100% !important;
     padding: 1rem 0 1.4rem 0 !important;
 }
 .stDownloadButton > button {
