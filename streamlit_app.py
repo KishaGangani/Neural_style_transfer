@@ -128,7 +128,7 @@ CSS = """
 /* Hide Streamlit default chrome */
 header[data-testid="stHeader"],
 #MainMenu,
-footer,
+footer:not(.footer-section),
 [data-testid="stToolbar"],
 [data-testid="stDecoration"],
 [data-testid="stStatusWidget"] {
