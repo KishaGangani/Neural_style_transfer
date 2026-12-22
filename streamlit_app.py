@@ -5,7 +5,6 @@ import os
 import re
 import torch
 import streamlit as st
-import streamlit.components.v1 as components
 from PIL import Image
 from torchvision import transforms
 
@@ -1023,7 +1022,7 @@ FAQS_AND_FOOTER = """
 CSS_COMPACT = "\n".join(line.strip() for line in CSS.splitlines() if line.strip())
 st.markdown(CSS_COMPACT, unsafe_allow_html=True)
 st.markdown(BACKGROUND_AND_NAVBAR, unsafe_allow_html=True)
-components.html(NEURAL_CANVAS_SCRIPT, height=0)
+st.iframe(NEURAL_CANVAS_SCRIPT, height=1)
 
 # Persist previous selections & result across reruns (mirrors hidden form fields in app.py)
 if 'content_filename' not in st.session_state:
