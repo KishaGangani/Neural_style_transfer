@@ -1,0 +1,25 @@
+# Large datasets (not needed for Streamlit inference)
+content-whole-data/
+style-whole-data/
+content_data/
+style_data/
+
+# Runtime user uploads
+static/uploads/*
+!static/uploads/.gitkeep
+
+# Unused experiment checkpoints & optimizer states
+experiments/cuda_test/
+experiments/experimental/
+experiments/big_dataset/optimizer_*.pth
+experiments/big_dataset/decoder_1.pth
+experiments/big_dataset/decoder_2.pth
+experiments/big_dataset/decoder_3.pth
+experiments/big_dataset/decoder_4.pth
+experiments/big_dataset/output_*.png
+
+# Python cache & IDE
+__pycache__/
+*.py[cod]
+.vscode/
+.env
